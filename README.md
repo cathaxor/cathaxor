@@ -35,7 +35,7 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
 <img align="right" width="28%" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif" />
 
